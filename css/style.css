@@ -142,8 +142,11 @@ a { color: inherit; }
 .header__inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;   /* mobile: the wordmark and About sit centred */
   gap: var(--sp-4);
+}
+@media (min-width: 768px) {
+  .header__inner { justify-content: space-between; }
 }
 .header__logo,
 .header__nav .link {
@@ -173,9 +176,9 @@ a { color: inherit; }
 .tag {
   display: inline-flex;
   align-items: center;
-  padding: 2px var(--sp-3);
-  min-height: 24px;
-  border: 0;
+  padding: 12px var(--sp-3);
+  min-height: var(--tap);
+  border: 1px solid var(--c-border-pill);
   border-radius: var(--radius-pill);
   background: var(--c-surface);
   color: var(--c-text-muted);
@@ -191,8 +194,13 @@ a { color: inherit; }
 .tag:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 3px; }
 .tag[aria-pressed="true"] {
   background: var(--c-text-soft);
+  border-color: var(--c-text-soft);
   color: var(--c-on-accent);
   font-weight: var(--w-bold);
+}
+/* Desktop keeps Figma's compact 24px pill. */
+@media (min-width: 768px) {
+  .tag { padding: 2px var(--sp-3); min-height: 24px; border-color: transparent; }
 }
 
 /* --- Home: hero ----------------------------------------------------------- */
@@ -275,7 +283,7 @@ a { color: inherit; }
   font-size: var(--t-body-size);
   line-height: var(--t-body-lh);
   font-weight: var(--w-bold);
-  color: var(--c-text);
+  color: var(--c-text-soft);
 }
 .project__desc {
   font-size: var(--t-lead-size);
@@ -350,7 +358,7 @@ a { color: inherit; }
   line-height: var(--t-title-lh);
   font-weight: var(--w-bold);
   letter-spacing: var(--ls-wide);
-  color: var(--c-text);
+  color: var(--c-text-soft);
 }
 @media (min-width: 768px) { .cs__title { padding-top: 209px; } }
 
@@ -361,7 +369,7 @@ a { color: inherit; }
   font-size: var(--t-section-size);
   line-height: var(--t-section-lh);
   font-weight: var(--w-medium);
-  color: var(--c-text);
+  color: var(--c-text-soft);
 }
 .cs__sub {
   margin-top: var(--sp-5);
@@ -369,7 +377,7 @@ a { color: inherit; }
   line-height: var(--t-title-lh);
   font-weight: var(--w-medium);
   letter-spacing: var(--ls-wide);
-  color: var(--c-text);
+  color: var(--c-text-soft);
 }
 .cs__body {
   margin-top: var(--sp-3);
@@ -406,7 +414,7 @@ a { color: inherit; }
   font-size: var(--t-display-size);
   line-height: var(--t-display-lh);
   font-weight: var(--w-medium);
-  color: var(--c-text);
+  color: var(--c-text-soft);
 }
 @media (max-width: 767px) { .stat__value { font-size: 32px; line-height: 40px; } }
 .stat__label {
@@ -433,7 +441,7 @@ a { color: inherit; }
   font-size: var(--t-title-size);
   line-height: var(--t-title-lh);
   font-weight: var(--w-bold);
-  color: var(--c-text);
+  color: var(--c-text-soft);
 }
 @media (max-width: 767px) { .card__label { font-size: 24px; line-height: 32px; } }
 .card__text { margin-top: var(--sp-2); }
@@ -501,6 +509,81 @@ a { color: inherit; }
 @media (min-width: 768px) {
   .footer__copy { grid-column: 1 / -1; }
 }
+
+/* --- Case study hero -------------------------------------------------------
+   Figma lays two linear gradients over the hero image so it dissolves into the
+   page. Orion fades to #0A1D29, NextGen to #1D1D1D (its background token).
+   -------------------------------------------------------------------------- */
+.cs__hero {
+  --hero-tint: 12 35 49;
+  --hero-fade: 10 29 41;
+  position: relative;
+  margin-top: var(--sp-5);
+  background: rgb(var(--hero-fade));
+  overflow: hidden;
+}
+.cs__hero--nextgen { --hero-tint: 29 29 29; --hero-fade: 29 29 29; }
+.cs__hero > img,
+.cs__hero > video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.cs__hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(to bottom,
+      rgb(var(--hero-tint) / 0.40) 0%,
+      rgb(var(--hero-tint) / 0) 28%,
+      rgb(var(--hero-fade) / 0.55) 78%,
+      rgb(var(--hero-fade) / 1) 100%);
+}
+
+/* The four intro cards on Orion 2 carry a blue gradient in Figma. */
+.cs__cards > div {
+  padding: var(--sp-4);
+  border-radius: var(--radius-media);
+  background: linear-gradient(135deg, rgb(10 29 41) 0%, rgb(29 82 115) 100%);
+}
+
+/* "See an example of the Design System in action" */
+.cs__callout {
+  margin-top: var(--sp-6);
+  padding: var(--sp-4);
+  border: 1px solid rgb(13 38 82);
+  border-radius: 24px;
+  background: linear-gradient(to right,
+    rgb(18 19 24 / 0) 0%,
+    rgb(13 38 82) 30%,
+    rgb(13 38 82) 70%,
+    rgb(18 19 24 / 0) 100%);
+}
+.cs__callout h2 {
+  font-size: var(--t-title-size);
+  line-height: var(--t-title-lh);
+  font-weight: var(--w-bold);
+  color: var(--c-text-soft);
+}
+.cs__callout p { margin-top: var(--sp-4); }
+.cs__callout__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  margin-top: var(--sp-4);
+}
+.cs__callout__row .link {
+  padding: 12px var(--sp-4);
+  border-radius: 8px;
+  background: var(--c-surface-alt);
+  font-size: var(--t-body-size);
+  line-height: var(--t-body-lh);
+  font-weight: var(--w-medium);
+  text-decoration: none;
+}
+.cs__callout__row .link:hover { background: var(--c-surface); }
 
 /* --- Case study: the two image clusters Figma uses --------------------------
    .cs__cluster  three foundation thumbnails beside one wide screenshot
@@ -614,7 +697,7 @@ a { color: inherit; }
   font-weight: var(--w-bold);
   letter-spacing: 0.02em;
   text-transform: uppercase;
-  color: var(--c-text);
+  color: var(--c-text-soft);
 }
 .duo__text { margin-top: var(--sp-2); }
 
@@ -636,7 +719,7 @@ a { color: inherit; }
   font-size: var(--t-title-size);
   line-height: var(--t-title-lh);
   font-weight: var(--w-bold);
-  color: var(--c-text);
+  color: var(--c-text-soft);
 }
 .cs__learning p {
   margin-top: var(--sp-3);
@@ -657,3 +740,5 @@ a { color: inherit; }
   font-weight: var(--w-medium);
   color: var(--c-text-faint);
 }
+
+.cs__figure--crop img { aspect-ratio: 327 / 164; object-fit: cover; object-position: top center; }
