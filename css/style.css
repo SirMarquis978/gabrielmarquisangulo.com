@@ -502,6 +502,83 @@ a { color: inherit; }
   .footer__copy { grid-column: 1 / -1; }
 }
 
+/* --- Case study: the two image clusters Figma uses --------------------------
+   .cs__cluster  three foundation thumbnails beside one wide screenshot
+   .cs__pair     an asymmetric pair (desktop view + mobile view)
+   -------------------------------------------------------------------------- */
+.cs__cluster,
+.cs__pair {
+  display: grid;
+  gap: var(--sp-3);
+  margin-top: var(--sp-5);
+}
+@media (min-width: 768px) {
+  .cs__cluster { grid-template-columns: 111fr 636fr; align-items: start; }
+  .cs__pair    { grid-template-columns: 513fr 231fr; align-items: start; }
+}
+.cs__thumbs {
+  display: grid;
+  gap: var(--sp-3);
+  grid-template-columns: repeat(3, 1fr);
+}
+@media (min-width: 768px) { .cs__thumbs { grid-template-columns: 1fr; } }
+
+.cs__cluster img,
+.cs__pair img,
+.cs__thumbs img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-media);
+  background: var(--c-surface-alt);
+}
+
+/* Five brand skins in a row (Figma: 134x239 each) */
+.cs__skins {
+  display: grid;
+  gap: var(--sp-2);
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: var(--sp-5);
+}
+@media (min-width: 768px) { .cs__skins { grid-template-columns: repeat(5, 1fr); gap: var(--sp-3); } }
+.cs__skins img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 134 / 239;
+  object-fit: cover;
+  border-radius: var(--radius-media);
+  background: var(--c-surface-alt);
+}
+.duo > img,
+.trio > img,
+.trio img,
+.cs__shots img {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-media);
+  background: var(--c-surface-alt);
+}
+.trio img { aspect-ratio: 327 / 217; object-fit: cover; object-position: top center; }
+
+/* Rows of product screenshots. Figma crops these to a steady box rather than
+   letting full-page captures set their own height, so we crop too. */
+.cs__shots {
+  display: grid;
+  gap: var(--sp-3);
+  grid-template-columns: 1fr;
+  margin-top: var(--sp-5);
+}
+@media (min-width: 768px) {
+  .cs__shots { grid-template-columns: repeat(3, 1fr); }
+  .cs__shots--2 { grid-template-columns: repeat(2, 1fr); }
+}
+.cs__shots img {
+  aspect-ratio: 459 / 444;
+  object-fit: cover;
+  object-position: top center;
+}
+.cs__shots--2 img { aspect-ratio: 16 / 10; }
+
 /* --- Case study: small eyebrow marker ("DECISION 01/06", "CONTEXT") ------- */
 .cs__marker {
   font-size: 12px;

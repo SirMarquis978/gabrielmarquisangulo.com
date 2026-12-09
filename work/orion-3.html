@@ -91,12 +91,17 @@
     <h2 class="cs__head" id="h-challenge">The Challenge</h2>
     <h3 class="cs__sub">Scaling one system across every brand</h3>
     <p class="cs__body">Orion 2 unified our products, but every brand was still built as a copy. Our design director set two objectives for Orion 3: unify every component in one system that supports multiple brands, and allow branding at page, section or component level.</p>
-    <figure class="cs__figure">
-      <img src="../assets/img/orion3-c-800.webp" srcset="../assets/img/orion3-c-800.webp 800w, ../assets/img/orion3-c-1600.webp 1600w"
-           sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
-           alt="Brand identities applied across the same products" loading="lazy" decoding="async">
-      <figcaption class="cs__caption">Each brand, from Squadron 42 to brand vehicles, needed its own identity on the same products.</figcaption>
-    </figure>
+    <div class="cs__cluster">
+      <div class="cs__thumbs">
+        <img src="../assets/img/orion3-02-800.webp" alt="Colour foundation swatches" loading="lazy" decoding="async">
+        <img src="../assets/img/orion3-04-800.webp" alt="Type foundation specimen" loading="lazy" decoding="async">
+        <img src="../assets/img/orion3-05-800.webp" alt="Icon foundation set" loading="lazy" decoding="async">
+      </div>
+      <img src="../assets/img/orion3-03-800.webp" srcset="../assets/img/orion3-03-800.webp 800w, ../assets/img/orion3-03-1600.webp 1600w"
+           sizes="(min-width: 768px) 636px, calc(100vw - 32px)"
+           alt="The pledge store rendered in two different brand identities" loading="lazy" decoding="async">
+    </div>
+    <p class="cs__caption">Each brand, from Squadron 42 to brand vehicles, needed its own identity on the same products.</p>
   </section>
 
   <section class="cs__section wrap" aria-labelledby="h-arch">
@@ -113,6 +118,12 @@
         <p class="duo__text">Fixing it at the source wasn't possible: Figma's plugin API, the interface our scripts use to edit files, could read our shared variable collections but not change them.</p>
       </div>
     </div>
+
+    <figure class="cs__figure">
+      <img src="../assets/img/orion3-06-800.webp" srcset="../assets/img/orion3-06-800.webp 800w, ../assets/img/orion3-06-1600.webp 1600w" sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="The same component under two themes: one follows the brand, the other keeps its hardcoded colour" loading="lazy" decoding="async">
+      <figcaption class="cs__caption">When a brand theme changed, hardcoded components did not follow.</figcaption>
+    </figure>
 
     <h3 class="cs__sub">Two Options, One Decision</h3>
     <div class="duo">
@@ -131,6 +142,11 @@
     <p class="cs__marker">Decision 02/06</p>
     <h2 class="cs__head" id="h-define">Defining the architecture</h2>
     <p class="cs__body">Building a flexible foundation that lets multiple brands coexist within one unified system.</p>
+    <figure class="cs__figure">
+      <img src="../assets/img/orion3-07-800.webp" srcset="../assets/img/orion3-07-800.webp 800w, ../assets/img/orion3-07-1600.webp 1600w" sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="Diagram of the brand and sub-brand architecture branching from one shared foundation" loading="lazy" decoding="async">
+    </figure>
+
     <div class="trio">
       <div>
         <p class="duo__label">Unified the brand architecture</p>
@@ -146,8 +162,18 @@
       </div>
     </div>
 
+    <figure class="cs__figure">
+      <img src="../assets/img/orion3-08-800.webp" srcset="../assets/img/orion3-08-800.webp 800w, ../assets/img/orion3-08-1600.webp 1600w" sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="Token table showing each colour bound to a named variable across themes" loading="lazy" decoding="async">
+    </figure>
+
     <h3 class="cs__sub">Connecting design and development</h3>
     <p class="cs__body">I aligned the token naming between Figma and Storybook, building on the Storybook introduced with Orion 2, so designers and engineers rely on the same logic. A token in Figma now matches the same variable in code, giving every product a consistent base for implementation.</p>
+
+    <figure class="cs__figure">
+      <img src="../assets/img/orion3-09-800.webp" srcset="../assets/img/orion3-09-800.webp 800w, ../assets/img/orion3-09-1600.webp 1600w" sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="The Global, Primitive and Semantic token tiers and how values flow between them" loading="lazy" decoding="async">
+    </figure>
 
     <h3 class="cs__sub">Tokenization</h3>
     <p class="cs__body">I audited how Orion 2's 263 existing tokens were bound across components. Many were single-use and tightly coupled to one product, with little shared logic underneath. The team then moved to Global, Primitive and Semantic tiers, remapping 870+ tokens across all eight product teams. I contributed to the structure and its implementation.</p>
@@ -157,6 +183,11 @@
     <p class="cs__marker">Decision 03/06</p>
     <h2 class="cs__head" id="h-global">Global Foundations</h2>
     <p class="cs__body">The shared visual and structural foundations every product and brand builds on.</p>
+    <figure class="cs__figure">
+      <img src="../assets/img/orion3-10-800.webp" srcset="../assets/img/orion3-10-800.webp 800w, ../assets/img/orion3-10-1600.webp 1600w" sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="Font, dimension and shape: the three global foundations every brand inherits" loading="lazy" decoding="async">
+    </figure>
+
     <div class="duo">
       <div>
         <p class="duo__label">Performance and localization</p>
@@ -167,6 +198,15 @@
         <p class="duo__text">Identified rules and constraints for navigation, shapes, gradients and mixed light and dark themes.</p>
       </div>
     </div>
+    <div class="cs__pair">
+      <img src="../assets/img/orion3-11-800.webp" srcset="../assets/img/orion3-11-800.webp 800w, ../assets/img/orion3-11-1600.webp 1600w"
+           sizes="(min-width: 768px) 513px, calc(100vw - 32px)"
+           alt="The ship browsing page on desktop" loading="lazy" decoding="async">
+      <img src="../assets/img/orion3-12-800.webp" sizes="(min-width: 768px) 231px, calc(100vw - 32px)"
+           alt="The same page on mobile, scaled from the same baseline" loading="lazy" decoding="async">
+    </div>
+    <p class="cs__caption">One global value sets the baseline, and every size scales from it across devices.</p>
+
 
     <h3 class="cs__sub">Responsive and accessible scaling</h3>
     <p class="cs__body">One global value sets the baseline for type and spacing, and every other size scales from it, keeping text readable across devices. Localization added a constraint: fonts for languages like Chinese weigh over 10 MB, so loading one per brand had to be avoided.</p>
@@ -175,17 +215,23 @@
   <section class="cs__section wrap" aria-labelledby="h-colour">
     <p class="cs__marker">Decision 04/06</p>
     <h2 class="cs__head" id="h-colour">One palette. Three layers of colour.</h2>
+    <figure class="cs__figure">
+      <img src="../assets/img/orion3-13-800.webp" srcset="../assets/img/orion3-13-800.webp 800w, ../assets/img/orion3-13-1600.webp 1600w" sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="The colour model in layers: primitives, semantic values, then light and dark brand themes" loading="lazy" decoding="async">
+    </figure>
+
     <h3 class="cs__sub">Layering the Color System</h3>
     <p class="cs__body">I designed the colour model in layers: interaction states and brand themes each build on shared primitives. Semantic values carry states and modes through to each brand. Gradients were kept to assets and specific elements, a known risk when switching between brands.</p>
-    <figure class="cs__figure">
-      <img src="../assets/img/orion3-a-800.webp" sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
-           alt="The layered colour and type foundations" loading="lazy" decoding="async">
-    </figure>
   </section>
 
   <section class="cs__section wrap" aria-labelledby="h-final">
     <p class="cs__marker">Decision 05/06</p>
     <h2 class="cs__head" id="h-final">The Final Layer</h2>
+    <figure class="cs__figure">
+      <img src="../assets/img/orion3-14-800.webp" srcset="../assets/img/orion3-14-800.webp 800w, ../assets/img/orion3-14-1600.webp 1600w" sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="Branding applied at three levels: whole page, full-width section, single component" loading="lazy" decoding="async">
+    </figure>
+
     <div class="trio">
       <div>
         <p class="duo__label">Three levels of brand application</p>
@@ -206,6 +252,11 @@
     <p class="cs__marker">Decision 06/06</p>
     <h2 class="cs__head" id="h-ai">Extending the system through AI</h2>
     <p class="cs__body">Moving beyond documentation toward a more automated, accessible Design System workflow.</p>
+    <figure class="cs__figure">
+      <img src="../assets/img/orion3-15-800.webp" srcset="../assets/img/orion3-15-800.webp 800w, ../assets/img/orion3-15-1600.webp 1600w" sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="Vega, the design system AI agent, answering a request inside the team's workflow" loading="lazy" decoding="async">
+    </figure>
+
     <div class="duo">
       <div>
         <p class="duo__label">AI-powered design system automation</p>
@@ -221,6 +272,12 @@
   <section class="cs__section wrap" aria-labelledby="h-ship">
     <p class="cs__marker">Implementation</p>
     <h2 class="cs__head" id="h-ship">From system to shipped</h2>
+    <figure class="cs__figure">
+      <img src="../assets/img/orion3-16-800.webp" srcset="../assets/img/orion3-16-800.webp 800w, ../assets/img/orion3-16-1600.webp 1600w" sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="The Squadron 42 game page, built on Orion 3 and shipped publicly" loading="lazy" decoding="async">
+      <figcaption class="cs__caption">Squadron 42 in production, drawing its identity from the SQ42 product library.</figcaption>
+    </figure>
+
     <h3 class="cs__sub">Squadron 42 — Game page, Phase 0</h3>
     <p class="cs__body">The Squadron 42 game page is a live example of Orion 3 in production. With my design partner, I prepared the desktop and mobile design production flow across five sections, from the hero banner to launch and wishlist.</p>
     <p class="cs__body">The page draws its brand identity from the SQ42 product library, built on Orion 3’s shared foundations. The same structure that powers the rest of the ecosystem now ships publicly at squadron42.com.</p>
