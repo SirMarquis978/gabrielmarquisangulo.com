@@ -553,20 +553,14 @@ a { color: inherit; }
 .cs__callout {
   margin-top: var(--sp-6);
   padding: var(--sp-4);
-  border: 1px solid rgb(13 38 82);
-  border-radius: 24px;
   background: linear-gradient(to right,
-    rgb(18 19 24 / 0) 0%,
-    rgb(13 38 82) 30%,
-    rgb(13 38 82) 70%,
-    rgb(18 19 24 / 0) 100%);
+    rgb(18 19 24 / 0) 0%, rgb(13 38 82) 30%, rgb(13 38 82) 70%, rgb(18 19 24 / 0) 100%);
 }
 .cs__callout h2 {
-  font-size: var(--t-title-size);
-  line-height: var(--t-title-lh);
-  font-weight: var(--w-bold);
-  color: var(--c-text-soft);
+  font-size: 32px; line-height: 40px; font-weight: var(--w-bold); color: #fff;
 }
+@media (min-width: 768px) { .cs__callout h2 { font-size: 40px; line-height: 48px; } }
+.cs__callout p { font-size: 20px; line-height: 24px; }
 .cs__callout p { margin-top: var(--sp-4); }
 .cs__callout__row {
   display: flex;
@@ -575,14 +569,12 @@ a { color: inherit; }
   margin-top: var(--sp-4);
 }
 .cs__callout__row .link {
-  padding: 12px var(--sp-4);
-  border-radius: 8px;
-  background: var(--c-surface-alt);
-  font-size: var(--t-body-size);
-  line-height: var(--t-body-lh);
-  font-weight: var(--w-medium);
-  text-decoration: none;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 12px 24px; border-radius: 8px;
+  background: rgb(219 240 254); color: #000;
+  font-size: 16px; line-height: 24px; font-weight: var(--w-medium); text-decoration: none;
 }
+.cs__callout__row .link svg { width: 20px; height: 20px; flex: none; }
 .cs__callout__row .link:hover { background: var(--c-surface); }
 
 /* --- Case study: the two image clusters Figma uses --------------------------
@@ -742,3 +734,36 @@ a { color: inherit; }
 }
 
 .cs__figure--crop img { aspect-ratio: 327 / 164; object-fit: cover; object-position: top center; }
+
+/* --- Case study : fond de page et header (specs Figma) --- */
+body.cs-deep { background: #0a1d29; }
+body.cs-dark { background: #1d1d1d; }
+body.cs-deep .header, body.cs-dark .header,
+body.cs-deep .footer, body.cs-dark .footer { background: transparent; }
+
+.cs__header {
+  --hero-tint: 12 35 49;
+  --hero-fade: 10 29 41;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: 420px;
+  overflow: hidden;
+}
+.cs__header--dark { --hero-tint: 29 29 29; --hero-fade: 29 29 29; }
+@media (min-width: 768px) { .cs__header { min-height: 596px; } }
+
+.cs__header__media {
+  position: absolute; inset: 0; z-index: -2;
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: center;
+}
+.cs__header::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    linear-gradient(to bottom, rgb(var(--hero-tint) / 0.4) 88%, rgb(var(--hero-fade)) 100%),
+    linear-gradient(to left,   rgb(var(--hero-tint) / 0.4) 0%,  rgb(var(--hero-fade)) 100%);
+}
+.cs__header__inner { width: 100%; padding-block: var(--sp-6); }
+.cs__header .cs__title, .cs__header .cs__kicker { max-width: 554px; }
