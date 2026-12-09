@@ -44,15 +44,24 @@
 
     <!-- Audience filter. The data-audience values on each project below are an
          editorial first pass — change them to re-sort what each visitor sees. -->
-    <div class="tags" role="group" aria-label="Filter projects by audience">
-      <button class="tag" type="button" data-filter="all" aria-pressed="true">EVERYBODY</button>
-      <button class="tag" type="button" data-filter="recruiters" aria-pressed="false">RECRUITERS</button>
-      <button class="tag" type="button" data-filter="design-directors" aria-pressed="false">DESIGN DIRECTORS</button>
-      <button class="tag" type="button" data-filter="product-managers" aria-pressed="false">PRODUCT MANAGERS</button>
-      <button class="tag" type="button" data-filter="engineers" aria-pressed="false">ENGINEERS</button>
+    <!-- Audience filter. Each button carries its own introduction, taken
+         verbatim from the Portfolio-2027 Figma component
+         "Portfolio/Home/Navigation/Content" (one variant per Type).
+         The data-audience values on each project below are an editorial pass. -->
+    <div class="tags" role="group" aria-label="Choose an audience">
+      <button class="tag" type="button" data-filter="all" aria-pressed="true"
+              data-intro="Salut! I’m Gabriel, a Design Engineer focused on Design Systems and UI Engineering, passionate about building meaningful products that help and connect people. I’m exploring AI-assisted design and development.">EVERYBODY</button>
+      <button class="tag" type="button" data-filter="recruiters" aria-pressed="false"
+              data-intro="With 5 years of experience in product design, I've worked with companies of all sizes to craft thoughtful, user-centered solutions.">RECRUITERS</button>
+      <button class="tag" type="button" data-filter="design-directors" aria-pressed="false"
+              data-intro="I'm passionate about my craft. I believe in strong cross-functional collaboration and thrive in fast-moving, complex environments.">DESIGN DIRECTORS</button>
+      <button class="tag" type="button" data-filter="product-managers" aria-pressed="false"
+              data-intro="I bring end-to-end product thinking, from shaping direction to shipping real-world impact, through close collaboration with cross-functional teams.">PRODUCT MANAGERS</button>
+      <button class="tag" type="button" data-filter="engineers" aria-pressed="false"
+              data-intro="I’m tech-driven; while I’m not an engineer I can think in systems, not just ideas.">ENGINEERS</button>
     </div>
 
-    <p class="hero__text" id="hero-text">Salut! I’m Gabriel, a Design Engineer focused on Design Systems and UI Engineering, passionate about building meaningful products that help and connect people. I’m exploring AI-assisted design and development.</p>
+    <p class="hero__text" id="hero-text" aria-live="polite">Salut! I’m Gabriel, a Design Engineer focused on Design Systems and UI Engineering, passionate about building meaningful products that help and connect people. I’m exploring AI-assisted design and development.</p>
   </section>
 
   <section class="work wrap" aria-label="Selected work">
@@ -192,24 +201,19 @@
 
 <footer class="footer">
   <div class="wrap">
-    <div class="footer__top">
-      <a class="footer__logo" href="/">Gabriel Marquis-Angulo</a>
-      <!-- TODO: your words. Placeholder until you give me the real tagline. -->
-      <p class="footer__tagline">Let’s build something that scales.</p>
-    </div>
+    <div class="footer__inner">
+      <p class="footer__name">Gabriel Marquis-Angulo</p>
 
-    <nav class="footer__nav" aria-label="Footer">
-      <ul>
-        <li><a class="link" href="/about">About</a></li>
-        <li><a class="link" href="https://drive.google.com/file/d/1LGxWQ1tFsblSZXtWpga0TPBtIM8qV9Xx/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a></li>
-        <li><a class="link" href="https://www.linkedin.com/in/gabrielmarquisangulo/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-        <li><a class="link" href="mailto:marquisangulo@gmail.com">Contact</a></li>
-      </ul>
-    </nav>
+      <nav class="footer__nav" aria-label="Footer">
+        <ul>
+          <li><a class="link" href="/about">About</a></li>
+          <li><a class="link" href="https://drive.google.com/file/d/1LGxWQ1tFsblSZXtWpga0TPBtIM8qV9Xx/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a></li>
+          <li><a class="link" href="https://www.linkedin.com/in/gabrielmarquisangulo/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a class="link" href="mailto:marquisangulo@gmail.com">Contact</a></li>
+        </ul>
+      </nav>
 
-    <div class="footer__bottom">
-      <p class="footer__copy">© 2026 Gabriel Marquis-Angulo</p>
-      <a class="link footer__top-link" href="#main">Back to top <span class="link__arrow" aria-hidden="true">↑</span></a>
+      <p class="footer__copy">&copy; 2026 Gabriel Marquis-Angulo</p>
     </div>
   </div>
 </footer>

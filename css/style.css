@@ -164,7 +164,11 @@ a { color: inherit; }
 .tags {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--sp-2);
+  gap: 12px;
+  justify-content: center;   /* Figma mobile: filters wrap and centre */
+}
+@media (min-width: 768px) {
+  .tags { gap: 13px; justify-content: flex-start; }
 }
 .tag {
   display: inline-flex;
@@ -195,15 +199,30 @@ a { color: inherit; }
 .hero { padding-top: 116px; }
 @media (min-width: 768px) { .hero { padding-top: 209px; } }
 
+/* The intro swaps with the audience filter, so the box keeps a fixed height
+   (Figma: 480 mobile / 384 desktop) and the text sits centred in it. That is
+   what stops the page below from jumping between filters. */
 .hero__text {
   margin-top: var(--sp-4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 480px;
   font-size: var(--t-hero-size);
   line-height: var(--t-hero-lh);
   font-weight: var(--w-medium);
+  letter-spacing: var(--ls-wide);
   color: var(--c-text-soft);
-  max-width: 20ch;
+  text-align: center;        /* Figma mobile */
 }
-@media (min-width: 768px) { .hero__text { max-width: none; } }
+@media (min-width: 768px) {
+  .hero__text {
+    min-height: 384px;
+    justify-content: flex-start;
+    text-align: left;
+    letter-spacing: normal;
+  }
+}
 
 /* --- Home: project list --------------------------------------------------- */
 .work { padding-block: 120px var(--sp-5); }
@@ -420,48 +439,36 @@ a { color: inherit; }
 .card__text { margin-top: var(--sp-2); }
 
 /* --- Footer --------------------------------------------------------------
-   Structure modelled on Katie Herndon's footer, rebuilt in Gabriel's palette.
+   One footer, shared by every page. Divider rule on top, wordmark once at the
+   Figma size (24/32 Medium), the four links, then the copyright line.
    -------------------------------------------------------------------------- */
 .footer {
   margin-top: var(--sp-9);
   background: var(--c-bg);
-  padding-block: var(--sp-5) var(--sp-4);
 }
-@media (min-width: 768px) { .footer { padding-block: 48px var(--sp-4); } }
-
-/* Row 1 — wordmark + tagline */
-.footer__top {
+.footer__inner {
+  border-top: 1px solid var(--c-border);
+  padding-block: var(--sp-4);
   display: grid;
   gap: var(--sp-4);
 }
 @media (min-width: 768px) {
-  .footer__top {
+  .footer__inner {
+    padding-block: var(--sp-9);
     grid-template-columns: 1fr auto;
-    align-items: center;
+    align-items: start;
+    column-gap: var(--sp-6);
   }
 }
-.footer__logo {
-  font-size: var(--t-flogo-size);
-  line-height: var(--t-flogo-lh);
+
+.footer__name {
+  font-size: 24px;
+  line-height: 32px;
   font-weight: var(--w-medium);
   letter-spacing: var(--ls-wide);
   color: var(--c-text-soft);
-  text-decoration: none;
 }
-.footer__logo:hover { color: var(--c-text); }
-.footer__logo:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 3px; }
 
-.footer__tagline {
-  font-size: var(--t-title-size);
-  line-height: var(--t-title-lh);
-  font-weight: var(--w-medium);
-  letter-spacing: var(--ls-wide);
-  color: var(--c-text);
-}
-@media (max-width: 767px) { .footer__tagline { font-size: 24px; line-height: 32px; } }
-
-/* Row 2 — navigation */
-.footer__nav { margin-top: var(--sp-3); }
 .footer__nav ul {
   display: flex;
   flex-direction: column;
@@ -471,7 +478,7 @@ a { color: inherit; }
   .footer__nav ul {
     flex-direction: row;
     justify-content: flex-end;
-    gap: var(--sp-4);
+    gap: var(--sp-5);
   }
 }
 .footer__nav .link {
@@ -481,33 +488,19 @@ a { color: inherit; }
   font-weight: var(--w-medium);
   color: var(--c-text-dim);
 }
+@media (min-width: 768px) {
+  .footer__nav .link { font-size: var(--t-lead-size); line-height: var(--t-lead-lh); }
+}
 .footer__nav .link:hover { color: var(--c-text); }
 
-/* Row 3 — rule, copyright, back to top */
-.footer__bottom {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-2);
-  margin-top: var(--sp-6);
-  padding-top: var(--sp-3);
-  border-top: 1px solid var(--c-border);
-}
-@media (min-width: 768px) {
-  .footer__bottom {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--sp-4);
-  }
-}
-.footer__copy,
-.footer__top-link {
+.footer__copy {
   font-size: var(--t-sm-size);
   line-height: var(--t-sm-lh);
   color: var(--c-text-faint);
 }
-.footer__top-link { min-height: var(--tap); }
-.footer__top-link:hover { color: var(--c-text); }
+@media (min-width: 768px) {
+  .footer__copy { grid-column: 1 / -1; }
+}
 
 /* --- Case study: small eyebrow marker ("DECISION 01/06", "CONTEXT") ------- */
 .cs__marker {

@@ -1,15 +1,20 @@
-/* main.js — two small behaviours: the audience filter and autoplay courtesy.
-   Everything works without JS; this only enhances. */
-
+/* Home: the audience filter.
+   Each .tag carries its own introduction in data-intro (verbatim from Figma)
+   and its own data-filter, which selects which projects stay visible. */
 (function () {
   "use strict";
 
-  /* --- Audience filter --------------------------------------------------- */
   var tags = document.querySelectorAll(".tag[data-filter]");
   var projects = document.querySelectorAll("#project-list .project");
   var empty = document.getElementById("filter-empty");
+  var intro = document.getElementById("hero-text");
 
-  function apply(filter) {
+  function apply(tag) {
+    if (intro && tag.dataset.intro) {
+      intro.textContent = tag.dataset.intro;
+    }
+
+    var filter = tag.dataset.filter;
     var shown = 0;
     projects.forEach(function (p) {
       var list = (p.dataset.audience || "").split(/\s+/);
@@ -24,11 +29,10 @@
     tag.addEventListener("click", function () {
       tags.forEach(function (t) { t.setAttribute("aria-pressed", "false"); });
       tag.setAttribute("aria-pressed", "true");
-      apply(tag.dataset.filter);
+      apply(tag);
     });
   });
 
-  /* --- Respect reduced motion on the looping cover videos ---------------- */
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     document.querySelectorAll("video[autoplay]").forEach(function (v) {
       v.removeAttribute("autoplay");
