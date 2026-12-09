@@ -576,7 +576,21 @@ body.cs-dark .cs__cards > div { background: rgb(43 43 43); }
   font-size: 16px; line-height: 24px; font-weight: var(--w-medium); text-decoration: none;
 }
 .cs__callout__row .link svg { width: 20px; height: 20px; flex: none; }
-.cs__callout__row .link:hover { background: var(--c-surface); }
+/* Etats des boutons du callout. Base rgb(219 240 254) / texte noir.
+   Le survol fonce le fond d'un cran plutot que d'inverser : le texte reste
+   noir et le contraste ne descend jamais sous 12:1. */
+.cs__callout__row .link:hover {
+  background: rgb(188 224 253);
+  color: #000;
+  text-decoration: none;
+}
+.cs__callout__row .link:active { background: rgb(158 209 251); color: #000; }
+.cs__callout__row .link:focus-visible {
+  outline: 2px solid rgb(219 240 254);
+  outline-offset: 3px;
+  background: rgb(188 224 253);
+  color: #000;
+}
 
 /* --- Case study: the two image clusters Figma uses --------------------------
    .cs__cluster  three foundation thumbnails beside one wide screenshot
