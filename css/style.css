@@ -433,10 +433,10 @@ a { color: inherit; }
 @media (min-width: 768px) { .cards { grid-template-columns: repeat(2, 1fr); } }
 .card {
   padding: var(--sp-4);
-  border: 1px solid var(--c-accent-deep);
-  border-radius: var(--radius-media);
-  background: var(--c-surface-alt);
+  border-radius: 8px;
+  background: linear-gradient(90deg, rgb(10 29 41) 0%, rgb(29 82 115) 100%);
 }
+body.cs-dark .card { background: rgb(43 43 43); }
 .card__label {
   font-size: var(--t-title-size);
   line-height: var(--t-title-lh);
@@ -545,9 +545,10 @@ a { color: inherit; }
 /* The four intro cards on Orion 2 carry a blue gradient in Figma. */
 .cs__cards > div {
   padding: var(--sp-4);
-  border-radius: var(--radius-media);
-  background: linear-gradient(135deg, rgb(10 29 41) 0%, rgb(29 82 115) 100%);
+  border-radius: 8px;
+  background: linear-gradient(90deg, rgb(10 29 41) 0%, rgb(29 82 115) 100%);
 }
+body.cs-dark .cs__cards > div { background: rgb(43 43 43); }
 
 /* "See an example of the Design System in action" */
 .cs__callout {
