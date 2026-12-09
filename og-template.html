@@ -23,4 +23,10 @@
   <div class="og__rule"></div>
   <p class="og__meta">Design systems &amp; UI engineering · Orion · NextGen</p>
 </div>
+<script>
+  // Dev tool only: /og-template.html?n=Titre&r=Sous-titre&m=Ligne de pied
+  const q = new URLSearchParams(location.search);
+  const set = (sel, key) => { const v = q.get(key); if (v) document.querySelector(sel).textContent = v; };
+  set('.og__name', 'n'); set('.og__role', 'r'); set('.og__meta', 'm');
+</script>
 </body></html>
