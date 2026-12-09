@@ -1,0 +1,98 @@
+/* ==========================================================================
+   tokens.css — the only place raw values live.
+   Every value below was read from the Figma file "Portfolio-2027".
+   Mobile-first: :root holds the mobile values, the media query overrides
+   the handful that change on desktop.
+   ========================================================================== */
+
+:root {
+
+  /* --- Colour ------------------------------------------------------------ */
+  --c-bg:            #121318;  /* page background */
+  --c-text:          #f7fbfd;  /* primary text */
+  --c-text-soft:     #c7c1b4;  /* warm secondary — logo, nav, body, footer */
+  --c-text-muted:    #b0ab9c;  /* inactive tag label */
+  --c-surface:       #211f1b;  /* inactive tag background */
+  --c-surface-alt:   #1a1b20;  /* raised neutral surface */
+  --c-on-accent:     #0f0e0c;  /* text on the active tag */
+  --c-accent:        #54adf7;  /* link / focus / highlight */
+  --c-accent-deep:   #1e577b;  /* deep accent, borders on media */
+
+  --c-border:        rgb(199 193 180 / 0.15);  /* #c7c1b4 @ 15% */
+  --c-text-faint:    rgb(199 193 180 / 0.60);  /* #c7c1b4 @ 60% */
+  --c-text-dim:      rgb(199 193 180 / 0.75);  /* #c7c1b4 @ 75% */
+
+  /* --- Type -------------------------------------------------------------- */
+  --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+
+  /* Univia Pro is deliberately absent: the Bold 700 files on disk carry an
+     Adobe Typekit EULA that forbids self-hosting. Inter Bold stands in.
+     To reinstate it later, define --font-display and swap it on .card__label. */
+
+  --w-regular: 400;
+  --w-medium:  500;
+  --w-bold:    700;
+
+  /* size / line-height pairs — mobile values */
+  --t-hero-size:    32px;  --t-hero-lh:    40px;   /* Home hero */
+  --t-display-size: 56px;  --t-display-lh: 64px;   /* About hero */
+  --t-logo-size:    20px;  --t-logo-lh:    24px;   /* header wordmark + nav */
+  --t-flogo-size:   24px;  --t-flogo-lh:   32px;   /* footer wordmark */
+  --t-section-size: 32px;  --t-section-lh: 40px;   /* case-study section head */
+  --t-title-size:   24px;  --t-title-lh:   32px;   /* page / block title */
+  --t-lead-size:    20px;  --t-lead-lh:    24px;   /* lead paragraph */
+  --t-body-size:    16px;  --t-body-lh:    24px;   /* body copy */
+  --t-sm-size:      14px;  --t-sm-lh:      20px;   /* eyebrow, tag, meta */
+
+  --ls-tight: -0.02em;   /* -2%  */
+  --ls-snug:  -0.18px;   /* eyebrow / tag */
+  --ls-wide:  0.01em;    /* 1%   */
+
+  /* --- Spacing — the real steps used in the Figma file ------------------- */
+  --sp-1:  4px;
+  --sp-2:  8px;
+  --sp-3: 16px;
+  --sp-4: 24px;
+  --sp-5: 32px;
+  --sp-6: 40px;
+  --sp-7: 50px;
+  --sp-8: 64px;
+  --sp-9: 80px;
+
+  /* --- Layout ------------------------------------------------------------ */
+  --margin:      16px;    /* mobile gutter, per Figma */
+  --margin-hero: 16px;    /* hero matches the gutter on mobile */
+  --maxw:      1280px;    /* desktop frame width */
+
+  --radius-media: 8px;
+  --radius-pill: 48px;
+
+  --tap: 44px;            /* minimum touch / click target */
+
+  /* --- Motion ------------------------------------------------------------ */
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --dur:  160ms;
+}
+
+/* --- Desktop ------------------------------------------------------------
+   One breakpoint, deliberately. The brief allows exactly two layouts, so
+   there is no tablet tier: below 768px everything uses the mobile layout.
+   ------------------------------------------------------------------------ */
+@media (min-width: 768px) {
+  :root {
+    --t-hero-size:    56px;  --t-hero-lh:    64px;
+    --t-display-size: 72px;  --t-display-lh: 80px;
+    --t-logo-size:    40px;  --t-logo-lh:    48px;
+    --t-flogo-size:   40px;  --t-flogo-lh:   48px;
+    --t-section-size: 64px;  --t-section-lh: 72px;
+    --t-title-size:   40px;  --t-title-lh:   48px;
+
+    --margin:      24px;   /* nav, projects, About, footer */
+    --margin-hero: 80px;   /* Home hero only — kept from Figma */
+  }
+}
+
+/* Respect the user's motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur: 0ms; }
+}

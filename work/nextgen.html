@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NextGen: Design System — Gabriel Marquis-Angulo</title>
+<meta name="description" content="Six brands, one foundation. Migrating BRP's design system from Adobe XD to Figma across 180+ website instances.">
+
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/icons/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="NextGen: Design System">
+<meta property="og:description" content="Six brands, one foundation. Built to scale.">
+
+<link rel="preload" href="../assets/fonts/inter-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="header__logo" href="../index.html">Gabriel Marquis-Angulo</a>
+    <nav class="header__nav" aria-label="Main">
+      <ul><li><a class="link" href="../about.html">About</a></li></ul>
+    </nav>
+  </div>
+</header>
+
+<main class="main" id="main">
+
+  <div class="wrap">
+    <a class="link cs__back" href="../index.html">← All work</a>
+    <h1 class="cs__title">NextGen: Design System</h1>
+    <p class="cs__kicker">Six brands. One foundation. Built to scale.</p>
+
+    <figure class="cs__figure">
+      <img src="../assets/img/nextgen-a-800.webp" srcset="../assets/img/nextgen-a-800.webp 800w, ../assets/img/nextgen-a-1600.webp 1600w"
+           sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="NextGen design system for BRP" loading="lazy" decoding="async">
+    </figure>
+  </div>
+
+  <section class="cs__section wrap" aria-labelledby="h-story">
+    <h2 class="cs__head" id="h-story">The Story</h2>
+    <p class="cs__body">In 2021, BRP asked our team to migrate, unify and scale their design system across six powersports brands: Ski-Doo, Sea-Doo, Can-Am, Lynx, Evinrude and Rotax. I led the migration from Adobe XD to Figma, designed the multi-brand architecture, and rebuilt the UI toolkits and naming behind 180+ website instances worldwide.</p>
+
+    <div class="duo">
+      <div>
+        <p class="duo__label">The challenge</p>
+        <p class="duo__text">Six brands, zero shared foundation: every component change made eleven times.</p>
+      </div>
+      <div>
+        <p class="duo__label">My role</p>
+        <p class="duo__text">Led the migration from Adobe XD to Figma, designed the multi-brand architecture, and rebuilt the UI toolkits and naming.</p>
+      </div>
+      <div>
+        <p class="duo__label">The approach</p>
+        <p class="duo__text">One core library, hosting a library for each brand.</p>
+      </div>
+      <div>
+        <p class="duo__label">The impact</p>
+        <p class="duo__text">One change instead of eleven, across six brands and 180+ websites.</p>
+      </div>
+    </div>
+
+    <p class="cs__caption">2021 – 2022 · 6 brands · 10 UI toolkits</p>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-rebuild">
+    <h2 class="cs__head" id="h-rebuild">Rebuild the system. Unify the brands.</h2>
+    <p class="cs__body">In 2021, BRP was running six powersports brands on a design system built for one. NextGen had been created on Adobe XD, a tool heading toward discontinuation with no shared token structure, no universal naming convention, and a maintenance burden that multiplied with every new brand added to the ecosystem.</p>
+
+    <h3 class="cs__sub">Six brands. Zero shared foundation.</h3>
+    <p class="cs__body">BRP's NextGen system ran on Adobe XD heading toward discontinuation with six brands, 180+ website instances and every component change made 11 times over.</p>
+    <p class="cs__body">No shared naming. No shared foundation. One constraint non-negotiable from day one: each brand had to keep its own identity.</p>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-discovery">
+    <h2 class="cs__head" id="h-discovery">Discovery</h2>
+    <div class="trio">
+      <div>
+        <p class="cs__marker">01</p>
+        <p class="duo__label">One library per brand, not connected</p>
+      </div>
+      <div>
+        <p class="cs__marker">02</p>
+        <p class="duo__label">One library for all brands</p>
+      </div>
+      <div>
+        <p class="cs__marker">03</p>
+        <p class="duo__label">A core library hosting brand libraries</p>
+      </div>
+    </div>
+    <p class="cs__body">We chose Solution 3, the architecture I designed: a core library hosting brand-specific libraries, each brand keeping its own identity while sharing a common foundation.</p>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-solution">
+    <h2 class="cs__head" id="h-solution">The Solution</h2>
+
+    <h3 class="cs__sub">Meet NextGen 2.0</h3>
+    <p class="cs__body">The new architecture separated core from brand. One shared foundation. Six brand-specific libraries built on top of it. Updates to the core propagated automatically. Brand identity stayed intact.</p>
+    <p class="cs__body">The token foundation followed the same logic. Decontextualize everything from “Footer-Link” to “Interface-Small-Regular”. From “Grey” to “Neutral-500”. Names that worked equally for designers and developers.</p>
+
+    <figure class="cs__figure">
+      <img src="../assets/img/nextgen-b-800.webp" srcset="../assets/img/nextgen-b-800.webp 800w, ../assets/img/nextgen-b-1600.webp 1600w"
+           sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="Core and brand library structure" loading="lazy" decoding="async">
+      <figcaption class="cs__caption">Diagram: core + brand libraries structure</figcaption>
+    </figure>
+
+    <h3 class="cs__sub">So many templates...</h3>
+    <p class="cs__body">I migrated 10 UI toolkits and rebuilt 10 component guidelines from scratch: variants, auto-layouts and universal naming applied across every brand.</p>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-beyond">
+    <h2 class="cs__head" id="h-beyond">Beyond the system</h2>
+
+    <h3 class="cs__sub">The products built on it.</h3>
+    <p class="cs__body">The system wasn’t the end goal: the products built on it were. I designed Can-Am’s compare tool, letting riders pick a model, choose a trim and compare key features side by side. On the Build Your Own configurator, I took an existing concept further, auditing each step by UX effort and impact before proposing improvements.</p>
+
+    <figure class="cs__figure">
+      <img src="../assets/img/nextgen-c-800.webp" srcset="../assets/img/nextgen-c-800.webp 800w, ../assets/img/nextgen-c-1600.webp 1600w"
+           sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="On-Road product experience built on NextGen" loading="lazy" decoding="async">
+      <figcaption class="cs__caption">E.g., the Can-Am Off-Road template used across the website.</figcaption>
+    </figure>
+
+    <h3 class="cs__sub">The system also powered the app.</h3>
+    <p class="cs__body">I didn't build BRP GO! Mirego did. But the design system was the foundation they built on shared components, consistent tokens, a multi-brand architecture built to move fast without recreating work from scratch.</p>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-outcomes">
+    <h2 class="cs__head" id="h-outcomes">Impact</h2>
+    <ul class="stats">
+      <li class="stat"><p class="stat__value">1200%</p><p class="stat__label">Download target exceeded</p></li>
+      <li class="stat"><p class="stat__value">11× → 1×</p><p class="stat__label">A component change made once instead of eleven times</p></li>
+      <li class="stat"><p class="stat__value">4.3★</p><p class="stat__label">Average rating, Canadian App Store</p></li>
+      <li class="stat"><p class="stat__value">180+</p><p class="stat__label">Websites built on one foundation</p></li>
+    </ul>
+
+    <div class="cs__learning">
+      <h2>Key Learning</h2>
+      <p>The hardest part of a multi-brand system isn't the components but it's deciding how brands relate to each other. Get that architecture right first and everything else follows.</p>
+    </div>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-next">
+    <p class="cs__marker">Next case study</p>
+    <h2 class="cs__sub" id="h-next">Orion 3 — Rebuilding for scale</h2>
+    <p class="cs__body">Token taxonomy rebuild, multi-brand theming, colour system overhaul, and MCP-powered automation.</p>
+    <p class="project__cta">
+      <a class="link link--tap" href="orion-3.html">Read case study <span class="link__arrow" aria-hidden="true">→</span></a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <a class="footer__logo" href="../index.html">Gabriel Marquis-Angulo</a>
+      <p class="footer__tagline">Let’s build something that scales.</p>
+    </div>
+
+    <nav class="footer__nav" aria-label="Footer">
+      <ul>
+        <li><a class="link" href="../about.html">About</a></li>
+        <li><a class="link" href="https://drive.google.com/file/d/1LGxWQ1tFsblSZXtWpga0TPBtIM8qV9Xx/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        <li><a class="link" href="https://www.linkedin.com/in/gabrielmarquisangulo/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a class="link" href="mailto:marquisangulo@gmail.com">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2026 Gabriel Marquis-Angulo</p>
+      <a class="link footer__top-link" href="#main">Back to top <span class="link__arrow" aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js" defer></script>
+</body>
+</html>

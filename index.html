@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Marquis-Angulo — Design Engineer</title>
+<meta name="description" content="Design Engineer focused on design systems and UI engineering. Case studies on Orion 3, Orion 2 and NextGen.">
+
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gabriel Marquis-Angulo — Design Engineer">
+<meta property="og:description" content="Design Engineer focused on design systems and UI engineering.">
+<!-- TODO: og:image — awaiting the 1200x630 dark version for review. -->
+
+<link rel="preload" href="assets/fonts/inter-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="header__logo" href="index.html" aria-current="page">Gabriel Marquis-Angulo</a>
+    <nav class="header__nav" aria-label="Main">
+      <ul><li><a class="link" href="about.html">About</a></li></ul>
+    </nav>
+  </div>
+</header>
+
+<main class="main" id="main">
+
+  <section class="hero wrap wrap--hero" aria-labelledby="hero-text">
+    <h1 class="visually-hidden">Gabriel Marquis-Angulo, Design Engineer</h1>
+
+    <!-- Audience filter. The data-audience values on each project below are an
+         editorial first pass — change them to re-sort what each visitor sees. -->
+    <div class="tags" role="group" aria-label="Filter projects by audience">
+      <button class="tag" type="button" data-filter="all" aria-pressed="true">EVERYBODY</button>
+      <button class="tag" type="button" data-filter="recruiters" aria-pressed="false">RECRUITERS</button>
+      <button class="tag" type="button" data-filter="design-directors" aria-pressed="false">DESIGN DIRECTORS</button>
+      <button class="tag" type="button" data-filter="product-managers" aria-pressed="false">PRODUCT MANAGERS</button>
+      <button class="tag" type="button" data-filter="engineers" aria-pressed="false">ENGINEERS</button>
+    </div>
+
+    <p class="hero__text" id="hero-text">Salut! I’m Gabriel, a Design Engineer focused on Design Systems and UI Engineering, passionate about building meaningful products that help and connect people. I’m exploring AI-assisted design and development.</p>
+  </section>
+
+  <section class="work wrap" aria-label="Selected work">
+    <h2 class="visually-hidden">Selected work</h2>
+    <ul id="project-list">
+
+      <li class="project" data-audience="recruiters design-directors product-managers engineers">
+        <div class="project__media">
+          <video src="assets/video/Orion3-Cover.mp4" poster="assets/video/Orion3-Cover-poster.webp"
+                 muted loop playsinline autoplay aria-label="Orion 3 design system in motion"></video>
+          <img src="assets/img/orion3-a-800.webp" alt="Orion 3 type scale and foundations"
+               loading="lazy" decoding="async" sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+          <img src="assets/img/orion3-c-800.webp" srcset="assets/img/orion3-c-800.webp 800w, assets/img/orion3-c-1600.webp 1600w"
+               alt="Orion 3 theming across brands" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+        </div>
+        <div class="project__body">
+          <div>
+            <p class="project__date">Late 2024 - On going</p>
+            <h3 class="project__name">Orion 3: The system that scales itself</h3>
+          </div>
+          <div>
+            <p class="project__desc">One architecture for every product, every brand and every theme to come. I helped turn that vision into a working system.</p>
+            <p class="project__cta">
+              <a class="link link--tap" href="work/orion-3.html">See Case Study <span class="link__arrow" aria-hidden="true">→</span></a>
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="project" data-audience="recruiters design-directors product-managers engineers">
+        <div class="project__media">
+          <img src="assets/img/orion2-a-800.webp" srcset="assets/img/orion2-a-800.webp 800w, assets/img/orion2-a-1600.webp 1600w"
+               alt="Orion 2 design system overview" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+          <img src="assets/img/orion2-b-800.webp" srcset="assets/img/orion2-b-800.webp 800w, assets/img/orion2-b-1600.webp 1600w"
+               alt="Star Citizen ships page built on Orion 2" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+          <img src="assets/img/orion2-c-800.webp" srcset="assets/img/orion2-c-800.webp 800w, assets/img/orion2-c-1600.webp 1600w"
+               alt="Spectrum component library" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+        </div>
+        <div class="project__body">
+          <div>
+            <p class="project__date">2023-2024</p>
+            <h3 class="project__name">Orion 2: A design system for 5.6 million players</h3>
+          </div>
+          <div>
+            <p class="project__desc">From 14 independent design systems to one: adopted by 10 teams, with 94% of component insertions coming from product teams.</p>
+            <p class="project__cta">
+              <a class="link link--tap" href="work/orion-2.html">See Case Study <span class="link__arrow" aria-hidden="true">→</span></a>
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="project" data-audience="recruiters design-directors product-managers">
+        <div class="project__media">
+          <img src="assets/img/nextgen-a-800.webp" srcset="assets/img/nextgen-a-800.webp 800w, assets/img/nextgen-a-1600.webp 1600w"
+               alt="NextGen design system for BRP" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+          <img src="assets/img/nextgen-b-800.webp" srcset="assets/img/nextgen-b-800.webp 800w, assets/img/nextgen-b-1600.webp 1600w"
+               alt="Build-your-own configurator" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+          <img src="assets/img/nextgen-c-800.webp" srcset="assets/img/nextgen-c-800.webp 800w, assets/img/nextgen-c-1600.webp 1600w"
+               alt="On-Road product experience" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+        </div>
+        <div class="project__body">
+          <div>
+            <p class="project__date">2021-2022</p>
+            <h3 class="project__name">NextGen - Design System</h3>
+          </div>
+          <div>
+            <p class="project__desc">Six brands, one foundation. I led the migration to Figma and designed the core and brand library architecture behind 180+ websites.</p>
+            <p class="project__cta">
+              <a class="link link--tap" href="work/nextgen.html">See Case Study <span class="link__arrow" aria-hidden="true">→</span></a>
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <!-- No case study yet: the row renders, but carries no link. -->
+      <li class="project" data-audience="design-directors engineers">
+        <div class="project__media">
+          <img src="assets/img/genie-a-800.webp" srcset="assets/img/genie-a-800.webp 800w, assets/img/genie-a-1600.webp 1600w"
+               alt="Compliance checklist and Genie plugin" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+          <img src="assets/img/genie-b-800.webp" srcset="assets/img/genie-b-800.webp 800w, assets/img/genie-b-1600.webp 1600w"
+               alt="Genie plugin interface" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+          <img src="assets/img/genie-c-800.webp" srcset="assets/img/genie-c-800.webp 800w, assets/img/genie-c-1600.webp 1600w"
+               alt="Compliance checklist in use" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+        </div>
+        <div class="project__body">
+          <div>
+            <p class="project__date">2024</p>
+            <h3 class="project__name">Compliance Checklist &amp; Genie Plugin</h3>
+          </div>
+          <div>
+            <p class="project__desc">On going...</p>
+            <p class="project__status">Case study in progress</p>
+          </div>
+        </div>
+      </li>
+
+      <li class="project" data-audience="product-managers engineers">
+        <div class="project__media">
+          <img src="assets/img/cms-a-800.webp" srcset="assets/img/cms-a-800.webp 800w, assets/img/cms-a-1600.webp 1600w"
+               alt="Content management system" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+          <img src="assets/img/cms-b-800.webp" srcset="assets/img/cms-b-800.webp 800w, assets/img/cms-b-1600.webp 1600w"
+               alt="Editing experience" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+          <img src="assets/img/cms-c-800.webp" srcset="assets/img/cms-c-800.webp 800w, assets/img/cms-c-1600.webp 1600w"
+               alt="Skin configuration" loading="lazy" decoding="async"
+               sizes="(min-width: 768px) 391px, calc(100vw - 32px)">
+        </div>
+        <div class="project__body">
+          <div>
+            <p class="project__date">2022</p>
+            <h3 class="project__name">Content Management System...</h3>
+          </div>
+          <div>
+            <p class="project__desc">On going...</p>
+            <p class="project__status">Case study in progress</p>
+          </div>
+        </div>
+      </li>
+
+    </ul>
+    <p class="project__status" id="filter-empty" hidden>No projects match that audience yet.</p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <a class="footer__logo" href="index.html">Gabriel Marquis-Angulo</a>
+      <!-- TODO: your words. Placeholder until you give me the real tagline. -->
+      <p class="footer__tagline">Let’s build something that scales.</p>
+    </div>
+
+    <nav class="footer__nav" aria-label="Footer">
+      <ul>
+        <li><a class="link" href="about.html">About</a></li>
+        <li><a class="link" href="https://drive.google.com/file/d/1LGxWQ1tFsblSZXtWpga0TPBtIM8qV9Xx/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        <li><a class="link" href="https://www.linkedin.com/in/gabrielmarquisangulo/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a class="link" href="mailto:marquisangulo@gmail.com">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2026 Gabriel Marquis-Angulo</p>
+      <a class="link footer__top-link" href="#main">Back to top <span class="link__arrow" aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

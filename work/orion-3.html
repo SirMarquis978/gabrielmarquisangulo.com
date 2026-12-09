@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orion 3: The system that scales itself — Gabriel Marquis-Angulo</title>
+<meta name="description" content="Multi-brand architecture, design system governance and AI-powered workflows across eight products and 15+ brand identities.">
+
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/icons/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Orion 3: The system that scales itself">
+<meta property="og:description" content="One architecture for every product, every brand and every theme to come.">
+
+<link rel="preload" href="../assets/fonts/inter-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="header__logo" href="../index.html">Gabriel Marquis-Angulo</a>
+    <nav class="header__nav" aria-label="Main">
+      <ul><li><a class="link" href="../about.html">About</a></li></ul>
+    </nav>
+  </div>
+</header>
+
+<main class="main" id="main">
+
+  <div class="wrap">
+    <a class="link cs__back" href="../index.html">← All work</a>
+    <h1 class="cs__title">Orion 3: The system that scales itself</h1>
+    <p class="cs__kicker">Multi-brand architecture · Design System governance · AI-powered workflows</p>
+
+    <ul class="stats">
+      <li class="stat"><p class="stat__value">8</p><p class="stat__label">Products supported</p></li>
+      <li class="stat"><p class="stat__value">15+</p><p class="stat__label">Brand identities</p></li>
+      <li class="stat"><p class="stat__value">2 → 6</p><p class="stat__label">Team growth</p></li>
+      <li class="stat"><p class="stat__value">100%</p><p class="stat__label">Reusable component architecture</p></li>
+    </ul>
+
+    <figure class="cs__figure">
+      <video src="../assets/video/Orion3-Cover.mp4" poster="../assets/video/Orion3-Cover-poster.webp"
+             muted loop playsinline autoplay aria-label="Orion 3 across brands"></video>
+    </figure>
+  </div>
+
+  <section class="cs__section wrap" aria-labelledby="h-short">
+    <h2 class="cs__head" id="h-short">The short version</h2>
+    <div class="duo">
+      <div>
+        <p class="duo__label">Context</p>
+        <p class="duo__text">Orion is the design system behind Star Citizen’s web ecosystem: the RSI website, Spectrum, the Launcher and Squadron 42, used by 8 product teams.</p>
+      </div>
+      <div>
+        <p class="duo__label">Problem</p>
+        <p class="duo__text">Orion 2 unified our products, but every brand was still built as a copy. A theme change didn’t reach the components, so each new brand meant duplicated work.</p>
+      </div>
+      <div>
+        <p class="duo__label">What I did</p>
+        <p class="duo__text">As part of the design system team, I led the colour layering model, the Figma ↔ Storybook naming alignment and Vega, our AI agent, and co-led the migration of legacy variables.</p>
+      </div>
+      <div>
+        <p class="duo__label">Impact</p>
+        <p class="duo__text">One system for every brand: 15+ brand identities, branded at page, section or component level, without duplicating the component library.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-role">
+    <p class="cs__marker">My contribution</p>
+    <h2 class="cs__head" id="h-role">My role &amp; contribution</h2>
+    <h3 class="cs__sub">From maintaining a system to evolving its foundations</h3>
+    <p class="cs__body">I contributed to Orion 3 as part of the design system team. I led the audit of our 263 existing tokens, the colour layering model, the alignment of token naming between Figma and Storybook, and Vega.</p>
+    <p class="cs__body">I co-led the gradient conventions, the migration of legacy variables and the icon library, and contributed to the three-tier structure and responsive scaling.</p>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-challenge">
+    <p class="cs__marker">Business problem</p>
+    <h2 class="cs__head" id="h-challenge">The Challenge</h2>
+    <h3 class="cs__sub">Scaling one system across every brand</h3>
+    <p class="cs__body">Orion 2 unified our products, but every brand was still built as a copy. Our design director set two objectives for Orion 3: unify every component in one system that supports multiple brands, and allow branding at page, section or component level.</p>
+    <figure class="cs__figure">
+      <img src="../assets/img/orion3-c-800.webp" srcset="../assets/img/orion3-c-800.webp 800w, ../assets/img/orion3-c-1600.webp 1600w"
+           sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="Brand identities applied across the same products" loading="lazy" decoding="async">
+      <figcaption class="cs__caption">Each brand, from Squadron 42 to brand vehicles, needed its own identity on the same products.</figcaption>
+    </figure>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-arch">
+    <p class="cs__marker">Decision 01/06</p>
+    <h2 class="cs__head" id="h-arch">The architectural challenge</h2>
+    <h3 class="cs__sub">The binding problem</h3>
+    <div class="duo">
+      <div>
+        <p class="duo__label">The challenge</p>
+        <p class="duo__text">When we switched a brand theme, components didn't follow. Many colours were hardcoded on the components instead of being bound to tokens, so a theme change had nothing to update.</p>
+      </div>
+      <div>
+        <p class="duo__label">The constraint</p>
+        <p class="duo__text">Fixing it at the source wasn't possible: Figma's plugin API, the interface our scripts use to edit files, could read our shared variable collections but not change them.</p>
+      </div>
+    </div>
+
+    <h3 class="cs__sub">Two Options, One Decision</h3>
+    <div class="duo">
+      <div>
+        <p class="duo__label">The trade-off</p>
+        <p class="duo__text">Duplicating libraries per brand would have worked short term, but every shared change would then be repeated by all eight product teams.</p>
+      </div>
+      <div>
+        <p class="duo__label">The decision</p>
+        <p class="duo__text">Instead, the team wrote a script that went through each component, layer by layer, and bound every colour to the right token. Brand themes could then reach every component without duplicating a single library.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-define">
+    <p class="cs__marker">Decision 02/06</p>
+    <h2 class="cs__head" id="h-define">Defining the architecture</h2>
+    <p class="cs__body">Building a flexible foundation that lets multiple brands coexist within one unified system.</p>
+    <div class="trio">
+      <div>
+        <p class="duo__label">Unified the brand architecture</p>
+        <p class="duo__text">Replaced the fragmented Skins and Themes approach with a unified brand and sub-brand architecture.</p>
+      </div>
+      <div>
+        <p class="duo__label">Built a multi-brand token system</p>
+        <p class="duo__text">Evolved the token architecture to support distinct visual identities while preserving shared foundational values.</p>
+      </div>
+      <div>
+        <p class="duo__label">Introduced sub-brand customization</p>
+        <p class="duo__text">Enabled teams to create campaign-specific identities inherited from their main brand.</p>
+      </div>
+    </div>
+
+    <h3 class="cs__sub">Connecting design and development</h3>
+    <p class="cs__body">I aligned the token naming between Figma and Storybook, building on the Storybook introduced with Orion 2, so designers and engineers rely on the same logic. A token in Figma now matches the same variable in code, giving every product a consistent base for implementation.</p>
+
+    <h3 class="cs__sub">Tokenization</h3>
+    <p class="cs__body">I audited how Orion 2's 263 existing tokens were bound across components. Many were single-use and tightly coupled to one product, with little shared logic underneath. The team then moved to Global, Primitive and Semantic tiers, remapping 870+ tokens across all eight product teams. I contributed to the structure and its implementation.</p>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-global">
+    <p class="cs__marker">Decision 03/06</p>
+    <h2 class="cs__head" id="h-global">Global Foundations</h2>
+    <p class="cs__body">The shared visual and structural foundations every product and brand builds on.</p>
+    <div class="duo">
+      <div>
+        <p class="duo__label">Performance and localization</p>
+        <p class="duo__text">Defined technical considerations for managing multiple brand assets, fonts and international requirements.</p>
+      </div>
+      <div>
+        <p class="duo__label">Cross-brand experience guidelines</p>
+        <p class="duo__text">Identified rules and constraints for navigation, shapes, gradients and mixed light and dark themes.</p>
+      </div>
+    </div>
+
+    <h3 class="cs__sub">Responsive and accessible scaling</h3>
+    <p class="cs__body">One global value sets the baseline for type and spacing, and every other size scales from it, keeping text readable across devices. Localization added a constraint: fonts for languages like Chinese weigh over 10 MB, so loading one per brand had to be avoided.</p>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-colour">
+    <p class="cs__marker">Decision 04/06</p>
+    <h2 class="cs__head" id="h-colour">One palette. Three layers of colour.</h2>
+    <h3 class="cs__sub">Layering the Color System</h3>
+    <p class="cs__body">I designed the colour model in layers: interaction states and brand themes each build on shared primitives. Semantic values carry states and modes through to each brand. Gradients were kept to assets and specific elements, a known risk when switching between brands.</p>
+    <figure class="cs__figure">
+      <img src="../assets/img/orion3-a-800.webp" sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="The layered colour and type foundations" loading="lazy" decoding="async">
+    </figure>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-final">
+    <p class="cs__marker">Decision 05/06</p>
+    <h2 class="cs__head" id="h-final">The Final Layer</h2>
+    <div class="trio">
+      <div>
+        <p class="duo__label">Three levels of brand application</p>
+        <p class="duo__text">Established branding at the page, full-width section and individual component levels.</p>
+      </div>
+      <div>
+        <p class="duo__label">Visual identity separated from layout</p>
+        <p class="duo__text">Allowed visual properties to change while preserving consistent layouts, positioning and spacing.</p>
+      </div>
+      <div>
+        <p class="duo__label">Controlled component-level customization</p>
+        <p class="duo__text">Limited brand-specific properties to maintain visual cohesion and avoid unnecessary asset loading.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-ai">
+    <p class="cs__marker">Decision 06/06</p>
+    <h2 class="cs__head" id="h-ai">Extending the system through AI</h2>
+    <p class="cs__body">Moving beyond documentation toward a more automated, accessible Design System workflow.</p>
+    <div class="duo">
+      <div>
+        <p class="duo__label">AI-powered design system automation</p>
+        <p class="duo__text">Introduced a centralized AI agent that provides designers with a single source of truth, streamlines repetitive workflows and supports compliance reviews before validation and production.</p>
+      </div>
+      <div>
+        <p class="duo__label">AI-powered governance</p>
+        <p class="duo__text">Built a centralized AI agent using approved knowledge, custom skills and controlled execution rules to automate documentation, repetitive tasks, token workflows and compliance reviews.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-ship">
+    <p class="cs__marker">Implementation</p>
+    <h2 class="cs__head" id="h-ship">From system to shipped</h2>
+    <h3 class="cs__sub">Squadron 42 — Game page, Phase 0</h3>
+    <p class="cs__body">The Squadron 42 game page is a live example of Orion 3 in production. With my design partner, I prepared the desktop and mobile design production flow across five sections, from the hero banner to launch and wishlist.</p>
+    <p class="cs__body">The page draws its brand identity from the SQ42 product library, built on Orion 3’s shared foundations. The same structure that powers the rest of the ecosystem now ships publicly at squadron42.com.</p>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-delivers">
+    <p class="cs__marker">Project outcomes</p>
+    <h2 class="cs__head" id="h-delivers">What It Delivers</h2>
+    <p class="cs__body">Together, these decisions changed what the Design System could support: one shared foundation for every product and brand, branding at three levels without duplicated components, and AI-assisted workflows that keep the system documented.</p>
+    <div class="duo">
+      <div>
+        <p class="duo__label">8 products supported</p>
+        <p class="duo__text">Extended a unified Design System across eight digital products and experiences within the RSI ecosystem.</p>
+      </div>
+      <div>
+        <p class="duo__label">15+ brand identities supported</p>
+        <p class="duo__text">Enabled a flexible architecture supporting approximately 14 manufacturer identities alongside Squadron 42.</p>
+      </div>
+      <div>
+        <p class="duo__label">100% reusable component foundation</p>
+        <p class="duo__text">Established a shared component architecture supporting brand variations without duplicating the underlying component system.</p>
+      </div>
+      <div>
+        <p class="duo__label">2 → 6 stronger team collaboration</p>
+        <p class="duo__text">Expanded the Design System team, strengthening cross-functional decision-making, developer alignment and consistency across product teams.</p>
+      </div>
+    </div>
+
+    <div class="cs__learning">
+      <h2>Key Learning</h2>
+      <p>A design system that depends on one person isn't a system. It's a bottleneck. The real measure is whether it continues to work as teams grow, products multiply and new requirements emerge. Orion 3 reinforced an important principle in my approach: strong foundations are built to make tomorrow's complexity easier to manage.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <a class="footer__logo" href="../index.html">Gabriel Marquis-Angulo</a>
+      <p class="footer__tagline">Let’s build something that scales.</p>
+    </div>
+
+    <nav class="footer__nav" aria-label="Footer">
+      <ul>
+        <li><a class="link" href="../about.html">About</a></li>
+        <li><a class="link" href="https://drive.google.com/file/d/1LGxWQ1tFsblSZXtWpga0TPBtIM8qV9Xx/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        <li><a class="link" href="https://www.linkedin.com/in/gabrielmarquisangulo/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a class="link" href="mailto:marquisangulo@gmail.com">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2026 Gabriel Marquis-Angulo</p>
+      <a class="link footer__top-link" href="#main">Back to top <span class="link__arrow" aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js" defer></script>
+</body>
+</html>

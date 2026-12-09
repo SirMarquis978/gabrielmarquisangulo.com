@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orion 2: A design system for 5.6 million players — Gabriel Marquis-Angulo</title>
+<meta name="description" content="A legacy system rebuilt from the inside out, without stopping the platform. Fourteen independent design systems unified into one.">
+
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/icons/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Orion 2: A design system for 5.6 million players">
+<meta property="og:description" content="From 14 independent design systems to one, adopted by 10 teams.">
+
+<link rel="preload" href="../assets/fonts/inter-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="header__logo" href="../index.html">Gabriel Marquis-Angulo</a>
+    <nav class="header__nav" aria-label="Main">
+      <ul><li><a class="link" href="../about.html">About</a></li></ul>
+    </nav>
+  </div>
+</header>
+
+<main class="main" id="main">
+
+  <div class="wrap">
+    <a class="link cs__back" href="../index.html">← All work</a>
+    <h1 class="cs__title">Orion 2: A design system for 5.6 million players</h1>
+    <p class="cs__kicker">A legacy system rebuilt from the inside out, without stopping the platform. I unified independent product UIs into one component system, pushed for Storybook to reach design-to-code parity, and rolled Orion across 8 products.</p>
+
+    <div class="duo">
+      <div>
+        <p class="duo__label">The challenge</p>
+        <p class="duo__text">Around 14 independent design systems, one per product and flow.</p>
+      </div>
+      <div>
+        <p class="duo__label">My role</p>
+        <p class="duo__text">Started the migration with one other designer, grew the team to six, and pushed for Storybook.</p>
+      </div>
+      <div>
+        <p class="duo__label">The approach</p>
+        <p class="duo__text">Prove it on one page, then scale everywhere.</p>
+      </div>
+      <div>
+        <p class="duo__label">The impact</p>
+        <p class="duo__text">Adopted by 10 teams: 94% of 49K+ component insertions come from product teams.</p>
+      </div>
+    </div>
+
+    <p class="cs__caption">2022 – 2024 · 10 teams · ~30 designers &amp; developers onboarded</p>
+
+    <figure class="cs__figure">
+      <img src="../assets/img/orion2-a-800.webp" srcset="../assets/img/orion2-a-800.webp 800w, ../assets/img/orion2-a-1600.webp 1600w"
+           sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="Orion 2 design system overview" loading="lazy" decoding="async">
+    </figure>
+  </div>
+
+  <section class="cs__section wrap" aria-labelledby="h-challenge">
+    <h2 class="cs__head" id="h-challenge">The Challenge</h2>
+    <p class="cs__body">Every team was solving the same problem independently and none of them knew it. Each product and flow (Home, Store, Ship Pages, Spectrum…) ran its own design system, around 14 in total, with no tokens, inconsistent naming and zero parity between Figma and code.</p>
+
+    <!-- These four labels carried Univia Pro Bold in Figma. Inter Bold for v1. -->
+    <div class="cards">
+      <div class="card">
+        <p class="card__label">No Token Bridge</p>
+        <p class="card__text">Design decisions lived in people's heads, not in a shared system.</p>
+      </div>
+      <div class="card">
+        <p class="card__label">Duplicated Components</p>
+        <p class="card__text">Every new skin required rebuilding from scratch. No reusable foundation.</p>
+      </div>
+      <div class="card">
+        <p class="card__label">Product Fragmentation</p>
+        <p class="card__text">Each platform product maintained its own UI independently.</p>
+      </div>
+      <div class="card">
+        <p class="card__label">No Design-to-Code Parity</p>
+        <p class="card__text">Zero parity between Figma and code.</p>
+      </div>
+    </div>
+
+    <h3 class="cs__sub">One button, six versions</h3>
+    <p class="cs__body">Fragmentation was visible in the smallest component. The same button lived in separate files, each with its own states, colours and naming, maintained by different teams.</p>
+    <p class="cs__body">Every update had to be repeated in each file. Orion 2 replaced them with a single documented component, shared across every product.</p>
+
+    <figure class="cs__figure">
+      <img src="../assets/img/orion2-c-800.webp" srcset="../assets/img/orion2-c-800.webp 800w, ../assets/img/orion2-c-1600.webp 1600w"
+           sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="The Spectrum component library" loading="lazy" decoding="async">
+    </figure>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-approach">
+    <h2 class="cs__head" id="h-approach">Approach</h2>
+
+    <h3 class="cs__sub">Prove it in production</h3>
+    <p class="cs__body">Shipping a new design system on a live platform is a trust problem as much as a technical one. Teams needed proof before they'd adopt. Orion's first real test was the Ship Detail Page, audited with product and engineering, then rebuilt as a responsive Orion template.</p>
+    <p class="cs__body">It shipped and held, and became the proof point. The patterns it set, from templates to responsive behaviour, became the reference for every product that followed.</p>
+
+    <figure class="cs__figure">
+      <img src="../assets/img/orion2-b-800.webp" srcset="../assets/img/orion2-b-800.webp 800w, ../assets/img/orion2-b-1600.webp 1600w"
+           sizes="(min-width: 768px) 1232px, calc(100vw - 32px)"
+           alt="Ship Detail Page rebuilt on Orion 2" loading="lazy" decoding="async">
+      <figcaption class="cs__caption">Ship Detail Page — before &amp; after Orion 2</figcaption>
+    </figure>
+
+    <h3 class="cs__sub">Then scale everywhere</h3>
+    <p class="cs__body">Once teams had proof, adoption followed. I started the migration with one other designer; as it scaled, the team grew to six, three designers and three developers, swapping legacy components for their Orion equivalents, product by product.</p>
+    <p class="cs__body">Each swap was validated through user stories and A/B testing before shipping. Home, Authentication, Cart, Store, Subscriptions and Spectrum: every major product now runs on Orion.</p>
+
+    <h3 class="cs__sub">Architect components that think like code</h3>
+    <p class="cs__body">Developers were constantly reinterpreting Figma files. The same component meant different things on each side. The gap between design and code wasn't a communication problem, it was a structural one.</p>
+    <p class="cs__body">I designed every Orion component with slots and variant properties that mirror the React architecture developers use. There was no Storybook, so I pushed for one. Once built, each Figma component and its Storybook equivalent shared the same props, states and nesting.</p>
+
+    <h3 class="cs__sub">From fourteen systems to one</h3>
+    <p class="cs__body">While Orion was being built, the platform couldn't stop. Legacy and Orion ran in parallel, and teams kept shipping every sprint.</p>
+    <p class="cs__body">We consolidated the fragmented files into one structure: foundation, components, documentation and guidelines. Every product now pulls from the same source.</p>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-multibrand">
+    <h2 class="cs__head" id="h-multibrand">Ship multi-brand and see the limits</h2>
+    <h3 class="cs__sub">Solving? Not really...</h3>
+    <p class="cs__body">I delivered 5 visually distinct brand skins — Origin, Tumbril, Aegis, IAE, Argo — each built independently on the legacy system. It worked, but every new brand meant rebuilding from scratch.</p>
+    <p class="cs__body">This experience exposed the architectural gap that Orion 3 was designed to solve: a system where brands share one foundation instead of existing as isolated copies.</p>
+  </section>
+
+  <section class="cs__section wrap" aria-labelledby="h-outcomes">
+    <h2 class="cs__head" id="h-outcomes">Outcomes</h2>
+    <div class="duo">
+      <div>
+        <p class="duo__label">49K+ component insertions in the past year</p>
+        <p class="duo__text">Across 10 teams, 94% of them made by product teams, not the design system team.</p>
+      </div>
+      <div>
+        <p class="duo__label">8 products on one system</p>
+        <p class="duo__text">Home, Authentication, Cart, Store, Subscriptions and Spectrum share the same components and foundations.</p>
+      </div>
+      <div>
+        <p class="duo__label">~30 designers &amp; developers onboarded</p>
+        <p class="duo__text">APLO, CITY, EXP and Launcher were the first teams to adopt Orion as their single component system.</p>
+      </div>
+      <div>
+        <p class="duo__label">0 teams blocked during migration</p>
+        <p class="duo__text">Legacy and Orion ran in parallel throughout the transition. No product team ever waited for the new system.</p>
+      </div>
+    </div>
+
+    <div class="cs__learning">
+      <h2>What came next?</h2>
+      <p>Delivering 5 brands as independent skins showed me the ceiling, every new brand meant rebuilding from scratch. I needed an architecture where brands share one foundation. That became <a class="link" href="orion-3.html">Orion 3</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <a class="footer__logo" href="../index.html">Gabriel Marquis-Angulo</a>
+      <p class="footer__tagline">Let’s build something that scales.</p>
+    </div>
+
+    <nav class="footer__nav" aria-label="Footer">
+      <ul>
+        <li><a class="link" href="../about.html">About</a></li>
+        <li><a class="link" href="https://drive.google.com/file/d/1LGxWQ1tFsblSZXtWpga0TPBtIM8qV9Xx/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        <li><a class="link" href="https://www.linkedin.com/in/gabrielmarquisangulo/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a class="link" href="mailto:marquisangulo@gmail.com">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2026 Gabriel Marquis-Angulo</p>
+      <a class="link footer__top-link" href="#main">Back to top <span class="link__arrow" aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js" defer></script>
+</body>
+</html>
